@@ -1,0 +1,14 @@
+[
+  {
+    "text": "a.b a-b a.b",
+    "needle": "a.b"
+  },
+  {
+    "text": "[x][x]",
+    "needle": "[x]"
+  },
+  {
+    "text": "abc",
+    "needle": ""
+  }
+]
